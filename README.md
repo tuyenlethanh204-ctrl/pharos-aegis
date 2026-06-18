@@ -90,7 +90,6 @@ flowchart TD
 | `web/` | Vite + React demo app |
 | `docs/architecture.md` | Deeper architecture and Immunity-to-Pharos mapping |
 | `docs/demo.md` | Local Anvil and Pharos Atlantic walkthrough |
-| `HANDOFF.md` | Deployment handoff and submission notes |
 
 ## Quick Start
 
