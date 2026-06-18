@@ -1,0 +1,25 @@
+{
+  "name": "pharos-aegis",
+  "version": "0.1.0",
+  "description": "SDK, CLI, and MCP server for the Pharos Aegis AntibodyRegistry.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "pharos-aegis": "./cli/pharos-aegis.js",
+    "pharos-aegis-mcp": "./mcp/server.js"
+  },
+  "exports": {
+    ".": "./sdk/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "cli": "node ./cli/pharos-aegis.js",
+    "mcp": "node ./mcp/server.js"
+  },
+  "dependencies": {
+    "viem": "^2.21.53"
+  },
+  "overrides": {
+    "ws": "^8.21.0"
+  }
+}

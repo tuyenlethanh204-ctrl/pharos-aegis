@@ -1,4 +1,4 @@
-# Pharos Antibody Web Demo Implementation Plan
+# Pharos Aegis Web Demo Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -155,7 +155,7 @@ Create `web/index.html`:
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pharos Antibody</title>
+    <title>Pharos Aegis</title>
     <meta
       name="description"
       content="A live Pharos Atlantic demo for on-chain AI-agent threat intelligence."
@@ -763,7 +763,7 @@ export function Header() {
       <Link to="/" className="brand">
         <span className="brand-mark">PA</span>
         <span>
-          <strong>Pharos Antibody</strong>
+          <strong>Pharos Aegis</strong>
           <small>AI-agent threat intelligence</small>
         </span>
       </Link>
@@ -835,7 +835,7 @@ export function Home() {
           <StatusPill tone="safe">Live on Pharos Atlantic</StatusPill>
           <h1>An on-chain immune system for AI agents.</h1>
           <p>
-            Pharos Antibody lets agents check a shared threat registry before they sign.
+            Pharos Aegis lets agents check a shared threat registry before they sign.
             A confirmed threat becomes a reusable vaccine for every other agent.
           </p>
           <div className="hero-actions">
@@ -1357,7 +1357,7 @@ export function Demo() {
     <main className="page-shell demo-page">
       <section className="section-heading">
         <span className="eyebrow">Live testnet proof</span>
-        <h1>Check an address against the deployed Pharos Antibody registry.</h1>
+        <h1>Check an address against the deployed Pharos Aegis registry.</h1>
         <p>All verdicts on this page come from Pharos Atlantic, not mocked UI state.</p>
       </section>
 

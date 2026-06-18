@@ -1,0 +1,28 @@
+{
+  "$comment": "Network config for the Pharos Aegis skill. Gas/value amounts in cast/forge are always denominated in wei regardless of the symbol below. Fill `antibodyRegistry` after deploying with script/Deploy.s.sol.",
+  "networks": {
+    "atlantic": {
+      "name": "Pharos Atlantic Testnet",
+      "chainId": 688689,
+      "rpcUrl": "https://atlantic.dplabs-internal.com",
+      "wssUrl": "wss://atlantic.dplabs-internal.com",
+      "explorer": "https://atlantic.pharosscan.xyz",
+      "nativeCurrency": { "name": "Pharos", "symbol": "PHRS", "decimals": 18 },
+      "rateLimit": "500 requests / 5 min",
+      "contracts": {
+        "antibodyRegistry": "0x8B378080A8e72c9370033CB3a3319E05872Bf790"
+      }
+    },
+    "pacific": {
+      "name": "Pharos Pacific Mainnet",
+      "chainId": 1672,
+      "rpcUrl": "https://rpc.pharos.xyz",
+      "explorer": "https://www.pharosscan.xyz",
+      "nativeCurrency": { "name": "Pharos", "symbol": "PROS", "decimals": 18 },
+      "contracts": {
+        "antibodyRegistry": ""
+      }
+    }
+  },
+  "default": "atlantic"
+}

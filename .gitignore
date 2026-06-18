@@ -1,0 +1,32 @@
+# Compiler files
+cache/
+out/
+
+# Commonly ignored directories
+.logs/
+.ignore/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Generated forge doc output (project docs under docs/ ARE tracked)
+docs/book/
+
+# Dotenv file
+.env
+.env.*
+!.env.example
+
+# Node / tooling
+node_modules/
+web/dist/
+web/.vercel/
+*.tsbuildinfo
+
+# Local generated media / external source checkouts
+.external/
+artifacts/
+
+.DS_Store

@@ -1,8 +1,8 @@
-# Pharos Antibody Web Demo Design
+# Pharos Aegis Web Demo Design
 
 ## Purpose
 
-Build a browser demo that proves Pharos Antibody is deployed and usable on Pharos Atlantic
+Build a browser demo that proves Pharos Aegis is deployed and usable on Pharos Atlantic
 testnet. The demo must show real on-chain reads by default and support real wallet writes in
 an advanced section. It will be optimized for hackathon judges: fast to understand, easy to
 try, and visually clean.
